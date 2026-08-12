@@ -1,16 +1,20 @@
-## Hi there 👋
+I develop latent component based methods for multivariate 'omics data integration. I am Professor of Statistical Genomics at the University of Melbourne, Director of Melbourne Integrative Genomics, and a Chief Investigator in the ARC Centre of Excellence in Quantum Biotechnology.
 
-<!--
-**kimanh-lecao/kimanh-lecao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I began writing what became mixOmics in 2008, and released the first version in 2009. It is now an R toolkit used by more than 50,000 researchers a year, and in 2025 I co-founded **mixOmics Pro** with [Mike Rennie](https://github.com/mike-rennie) to secure its future and extend what it can do.
 
-Here are some ideas to get you started:
+### Now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| | &nbsp;&nbsp;&nbsp;&nbsp;Web&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;LinkedIn&nbsp; | &nbsp;&nbsp;GitHub&nbsp;&nbsp; |
+|---|:---:|:---:|:---:|
+| **[mixOmics Org](https://mixomics.org)** <br><small>Creator and lead developer of the open-source R package</small> | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon:globe-24.svg?color=white"><img src="https://api.iconify.design/octicon:globe-24.svg?color=black" alt="mixOmics Org Website" title="mixOmics Org Website" height="18"></picture>](https://mixomics.org) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:linkedin.svg?color=white"><img src="https://api.iconify.design/simple-icons:linkedin.svg?color=black" alt="mixOmics Org LinkedIn" title="mixOmics Org LinkedIn" height="18"></picture>](https://www.linkedin.com/company/mixomics) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:github.svg?color=white"><img src="https://api.iconify.design/simple-icons:github.svg?color=black" alt="mixOmics Org GitHub" title="mixOmics Org GitHub" height="18"></picture>](https://github.com/mixOmics-org) |
+| **[mixOmics Pro](https://mixomics.pro)** <br><small>Co-founder, co-CEO & CSO — science, education and community</small> | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon:globe-24.svg?color=white"><img src="https://api.iconify.design/octicon:globe-24.svg?color=black" alt="mixOmics Pro Website" title="mixOmics Pro Website" height="18"></picture>](https://mixomics.pro) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:linkedin.svg?color=white"><img src="https://api.iconify.design/simple-icons:linkedin.svg?color=black" alt="mixOmics Pro LinkedIn" title="mixOmics Pro LinkedIn" height="18"></picture>](https://www.linkedin.com/company/mixomics-pro) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:github.svg?color=white"><img src="https://api.iconify.design/simple-icons:github.svg?color=black" alt="mixOmics Pro GitHub" title="mixOmics Pro GitHub" height="18"></picture>](https://github.com/mixomics-pro) |
+| **[Lê Cao Lab](https://lecao-lab.science.unimelb.edu.au/)** <br><small>Lab Head</small> | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon:globe-24.svg?color=white"><img src="https://api.iconify.design/octicon:globe-24.svg?color=black" alt="Lê Cao Lab Website" title="Lê Cao Lab Website" height="18"></picture>](https://lecao-lab.science.unimelb.edu.au/) | | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:github.svg?color=white"><img src="https://api.iconify.design/simple-icons:github.svg?color=black" alt="Lê Cao Lab GitHub" title="Lê Cao Lab GitHub" height="18"></picture>](https://github.com/lecaolab) |
+| **[Melbourne Integrative Genomics](https://sites.research.unimelb.edu.au/integrative-genomics)** <br><small>Director since 2023</small> | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon:globe-24.svg?color=white"><img src="https://api.iconify.design/octicon:globe-24.svg?color=black" alt="MIG Website" title="MIG Website" height="18"></picture>](https://sites.research.unimelb.edu.au/integrative-genomics) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:linkedin.svg?color=white"><img src="https://api.iconify.design/simple-icons:linkedin.svg?color=black" alt="MIG LinkedIn" title="MIG LinkedIn" height="18"></picture>](https://www.linkedin.com/company/melbourne-integrative-genomics) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:github.svg?color=white"><img src="https://api.iconify.design/simple-icons:github.svg?color=black" alt="MIG GitHub" title="MIG GitHub" height="18"></picture>](https://github.com/melbintgen) |
+| **[QUBIC](https://www.qubic.au)** <br><small>Chief Investigator, ARC Centre of Excellence in Quantum Biotechnology, since 2024</small> | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/octicon:globe-24.svg?color=white"><img src="https://api.iconify.design/octicon:globe-24.svg?color=black" alt="QUBIC Website" title="QUBIC Website" height="18"></picture>](https://www.qubic.au) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:linkedin.svg?color=white"><img src="https://api.iconify.design/simple-icons:linkedin.svg?color=black" alt="QUBIC LinkedIn" title="QUBIC LinkedIn" height="18"></picture>](https://www.linkedin.com/company/arc-qubic) | [<picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons:github.svg?color=white"><img src="https://api.iconify.design/simple-icons:github.svg?color=black" alt="QUBIC GitHub" title="QUBIC GitHub" height="18"></picture>](https://github.com/Quantum-Working-Groups) |
+
+---
+
+**Contact**  
+E&nbsp; kimanh@lecaolab.org  
+ORCID [0000-0003-3923-1116](https://orcid.org/0000-0003-3923-1116)
+Scholar [amghzwsAAAAJ](https://scholar.google.com/citations?user=amghzwsAAAAJ)
