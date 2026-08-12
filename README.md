@@ -15,6 +15,6 @@ I began writing what became mixOmics in 2008, and released the first version in 
 ---
 
 **Contact**  
-E&nbsp; kimanh@lecaolab.org<br>  
-ORCID&nbsp; [0000-0003-3923-1116](https://orcid.org/0000-0003-3923-1116)<br>  
+E&nbsp; kimanh@lecaolab.org<br>
+ORCID&nbsp; [0000-0003-3923-1116](https://orcid.org/0000-0003-3923-1116)<br>
 Scholar&nbsp; [amghzwsAAAAJ](https://scholar.google.com/citations?user=amghzwsAAAAJ)  
